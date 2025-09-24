@@ -76,7 +76,7 @@ MCP-test/
 - `send_telegram_message` — Send Telegram messages, audio, video, or documents (with optional metadata)
 - `receive_telegram_updates` — Receive and download incoming Telegram messages and files
 
-### Scheduling & Job Tools
+### Scheduling & Job Tools (still in testing)
 
 - `schedule_telegram_message` — Schedule a Telegram message to be sent at a specific time (supports ISO datetime or relative times like "in 10 minutes")
 - `schedule_function_call` — Schedule any registered function to run once at a specified time
